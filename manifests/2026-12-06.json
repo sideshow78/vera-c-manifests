@@ -1,0 +1,38 @@
+{
+ "day": "2026-12-06",
+ "ledgerExport": {
+  "columns": [
+   "analysis_id",
+   "analyzed_at",
+   "class_id",
+   "question_text",
+   "display_posterior",
+   "prior",
+   "resolution_deadline",
+   "status",
+   "resolved_at",
+   "brier"
+  ],
+  "rows": 1900,
+  "sha256": "32e955fbeec7ba6797cb7e636d008c92906d86e3c4bb67279c20576ee5da5626",
+  "version": "ledger_export_v1"
+ },
+ "merkle": "merkle_v1",
+ "merkleRoot": "2f5490a453104da9b7424ae4f2c90e9699ecc5ffcd4272b8ccab37bc4e92b18e",
+ "recordCount": 4,
+ "records": [
+  {
+   "sha256": "1e65678b3809bdd8376e9f444836a98ce016a687e8980d6d1190fc56d6c90b7b"
+  },
+  {
+   "sha256": "9a11a94f3b05e29c0ffc292bf5d0b6ac21375de69617f802f21705ef5e23a75f"
+  },
+  {
+   "sha256": "e57a8ff59f4389d68f0591566bc00f9672b4c45ebbe3c523689223e0e040bd86"
+  },
+  {
+   "sha256": "e87d18d822e0bc12959328029b7b1e5a43db304d11b693bef010e70014f0b78c"
+  }
+ ],
+ "version": "manifest_v1"
+}
